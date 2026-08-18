@@ -1,0 +1,1280 @@
+/* =====================================================================
+   DSH 鏁寸珯鎹㈣偆 路 澧ㄧ豢 Ink + 鐞ョ弨 Amber + 闈掔摲 Celadon + 閾滅孩 Copper
+   ---------------------------------------------------------------------
+   绛栫暐锛氶噸鏄犲皠 --dsw-static-* 闈欐€佽壊鏉匡紙婧愬ご鑹诧級锛屽埆鍚嶅眰缁?var() 鑷姩绾ц仈銆?   瀵瑰簲銆婂洖绛旀帓鐗堣寖寮忋€嬬殑鑹插僵绯荤粺锛?     澧ㄧ豢 ink锛堢粍缁?绋抽噸锛壜?鐞ョ弨 amber锛圓I/杩涘寲锛壜?闈掔摲 celadon锛堜汉/鍗忓悓锛壜?閾滅孩 copper锛堥闄╋級
+   ===================================================================== */
+
+body {
+  /* ---- 涓昏壊锛欴eepSeek 钃?鈫?澧ㄧ豢/闈掔摲 ---- */
+  --dsw-static-deepseek-50: #f0f6f7;
+  --dsw-static-deepseek-100: #dce8ea;
+  --dsw-static-deepseek-200: #b8cdd1;
+  --dsw-static-deepseek-300: #8aa6ab;
+  --dsw-static-deepseek-400: #5aa5b3;
+  --dsw-static-deepseek-450: #3a8594;
+  --dsw-static-deepseek-500: #2d6b7a;
+  --dsw-static-deepseek-600: #3d5a5f;
+  --dsw-static-deepseek-700-delete: #2a4549;
+  --dsw-static-deepseek-800: #1d3438;
+  --dsw-static-deepseek-900: #14272b;
+
+  /* ---- 杈呭姪钃?鈫?闈掔摲 ---- */
+  --dsw-static-blue-50: #e8f4f6;
+  --dsw-static-blue-50p: #e8f4f6;
+  --dsw-static-blue-75: #e8f4f6;
+  --dsw-static-blue-100: #cce7ec;
+  --dsw-static-blue-300: #87c5d1;
+  --dsw-static-blue-400: #5aa5b3;
+  --dsw-static-blue-450: #3a8594;
+  --dsw-static-blue-500: #3a8594;
+  --dsw-static-blue-600: #2d6b7a;
+  --dsw-static-blue-800: #2d6b7a;
+  --dsw-static-blue-900: #1d3438;
+  --dsw-static-blue-950: #0d1b1e;
+
+  /* ---- 涓€ц摑鐏?鈫?澧ㄧ豢璋冧腑鎬?---- */
+  --dsw-static-neutral-bluish-00: #ffffff;
+  --dsw-static-neutral-bluish-50: #f7f9f8;
+  --dsw-static-neutral-bluish-60: #f2f7f6;
+  --dsw-static-neutral-bluish-75: #eff4f2;
+  --dsw-static-neutral-bluish-100: #e8efed;
+  --dsw-static-neutral-bluish-150: #e5edeb;
+  --dsw-static-neutral-bluish-200: #dde7e4;
+  --dsw-static-neutral-bluish-300: #c7d2cf;
+  --dsw-static-neutral-bluish-400: #a4b3ae;
+  --dsw-static-neutral-bluish-500: #8f9e9a;
+  --dsw-static-neutral-bluish-600: #7a8a86;
+  --dsw-static-neutral-bluish-700: #5c6d69;
+  --dsw-static-neutral-bluish-750: #3f4d4a;
+  --dsw-static-neutral-bluish-800: #303b39;
+  --dsw-static-neutral-bluish-850: #272f2e;
+  --dsw-static-neutral-bluish-875: #1f2624;
+  --dsw-static-neutral-bluish-900: #171d1c;
+  --dsw-static-neutral-bluish-950: #121716;
+  --dsw-static-neutral-bluish-1000: #0d1b1e;
+
+  /* ---- 璇箟锛氭垚鍔?鈫?HR 缁?---- */
+  --dsw-static-green-100: #e3f1e9;
+  --dsw-static-green-400: #6abf8a;
+  --dsw-static-green-500: #3d8b5f;
+  --dsw-static-green-900: #1d2e24;
+
+  /* ---- 璇箟锛氶敊璇?鈫?閾滅孩 ---- */
+  --dsw-static-red-50: #fbeae2;
+  --dsw-static-red-100: #f4d6ca;
+  --dsw-static-red-400: #d97652;
+  --dsw-static-red-500: #c25a3d;
+  --dsw-static-red-600: #b63d2f;
+  --dsw-static-red-900: #2a1210;
+
+  /* ---- 璇箟锛氳鍛?鈫?HR 鐞ョ弨 ---- */
+  --dsw-static-amber-100: #fbe8c8;
+  --dsw-static-amber-400: #f0b05a;
+  --dsw-static-amber-500: #e0943a;
+  --dsw-static-amber-600: #c77d2a;
+  --dsw-static-amber-900: #2a2015;
+}
+
+/* ---- 鍒悕灞傚厹搴曪紙鑻ュ埆鍚嶉潪鍐呰仈娉ㄥ叆锛屽垯鐩存帴鐢熸晥锛?--- */
+body {
+  --dsw-alias-bg-base: #f7f9f8 !important;
+  --dsw-alias-bg-layer-1: #ffffff;
+  --dsw-alias-bg-layer-2: #ffffff;
+  --dsw-alias-bg-layer-3: #ffffff;
+  --dsw-alias-bg-module-platform: #f0f6f7 !important;
+  --dsw-alias-bg-multi-select: #f0f6f7 !important;
+  --dsw-alias-bg-overlay: #eef3f1 !important;
+  --dsw-alias-border-l1: rgba(13,27,30,0.04);
+  --dsw-alias-border-l2: rgba(13,27,30,0.08);
+  --dsw-alias-border-l2-darkmode-thin: rgba(13,27,30,0.08);
+  --dsw-alias-border-l3: rgba(13,27,30,0.12);
+  --dsw-alias-border-l4: rgba(13,27,30,0.16);
+  --dsw-alias-brand-primary: #0d1b1e !important;
+  --dsw-alias-brand-primary-new-colorprimary-new-color: #2d6b7a !important;
+  --dsw-alias-brand-text: #0d1b1e !important;
+  --dsw-alias-brand-primary-invert: #f7f9f8 !important;
+  --dsw-alias-button-info-fill: #2d6b7a !important;
+  --dsw-alias-button-info-hover: #3a8594 !important;
+  --dsw-alias-button-primary-fill: #0d1b1e !important;
+  --dsw-alias-button-primary-hover: #14272b !important;
+  --dsw-alias-interactive-bg-hover: rgba(13,27,30,0.06) !important;
+  --dsw-alias-interactive-bg-active: rgba(13,27,30,0.10) !important;
+  --dsw-alias-interactive-bg-hover-accent: rgba(224,148,58,0.14) !important;
+  --dsw-alias-interactive-bg-hover-solid: #f0f6f7 !important;
+  --dsw-alias-label-primary: #0d1b1e !important;
+  --dsw-alias-label-primary-dimmed: #14272b !important;
+  --dsw-alias-label-primary-bluish: #2d6b7a !important;
+  --dsw-alias-label-secondary: #3d5a5f !important;
+  --dsw-alias-label-tertiary: #5a7a7f !important;
+  --dsw-alias-label-caption: #8aa6ab !important;
+  --dsw-alias-label-dimmed: #b8cdd1 !important;
+  --dsw-alias-markdown-inline-code: #f0f6f7 !important;
+  --dsw-alias-markdown-citation: #dce8ea !important;
+  --dsw-alias-markdown-tag: #f0f6f7 !important;
+  --dsw-alias-markdown-placeholder: #eef3f1 !important;
+  --dsw-alias-state-business-primary: #2d6b7a !important;
+  --dsw-alias-state-business-tertiary: #e8f4f6 !important;
+  --dsw-alias-state-success-primary: #3d8b5f !important;
+  --dsw-alias-state-success-secondary: #5aa06f !important;
+  --dsw-alias-state-success-tertiary: #e3f1e9 !important;
+  --dsw-alias-state-warn-primary: #e0943a !important;
+  --dsw-alias-state-warn-secondary: #f0b05a !important;
+  --dsw-alias-state-warn-tertiary: #fdf4e3 !important;
+  --dsw-alias-state-warn-label: #c77d2a !important;
+  --dsw-alias-state-error-primary: #b63d2f !important;
+  --dsw-alias-state-error-secondary: #d97652 !important;
+  --dsw-specific-bubble: #f0f6f7 !important;
+  --dsw-specific-bubble-highlight: #dce8ea !important;
+  --dsw-specific-sidebar-fill: #f0f6f7 !important;
+  --dsw-specific-sidebar-nav-item-active-accent: #e8f4f6 !important;
+  --dsw-specific-sidebar-nav-item-active: #dce8ea !important;
+  --dsw-specific-sidebar-nav-item-hover: #f0f6f7 !important;
+}
+
+body[data-ds-dark-theme] {
+  --dsw-alias-bg-base: #0d1b1e !important;
+  --dsw-alias-bg-layer-1: #14272b;
+  --dsw-alias-bg-layer-2: #1d3438;
+  --dsw-alias-bg-layer-3: #2a4549;
+  --dsw-alias-bg-module-platform: #1d3438 !important;
+  --dsw-alias-bg-overlay: #2a4549 !important;
+  --dsw-alias-border-l1: rgba(240,246,247,0.06);
+  --dsw-alias-border-l2: rgba(240,246,247,0.12);
+  --dsw-alias-border-l3: rgba(240,246,247,0.16);
+  --dsw-alias-border-l4: rgba(240,246,247,0.20);
+  --dsw-alias-brand-primary: #f7c980 !important;
+  --dsw-alias-brand-text: #f0f6f7 !important;
+  --dsw-alias-brand-primary-invert: #0d1b1e !important;
+  --dsw-alias-label-primary: #f0f6f7 !important;
+  --dsw-alias-label-secondary: #b8cdd1 !important;
+  --dsw-alias-label-tertiary: #8aa6ab !important;
+  --dsw-alias-label-caption: #5a7a7f !important;
+  --dsw-alias-label-dimmed: #3d5a5f !important;
+  --dsw-alias-interactive-bg-hover: rgba(240,246,247,0.08) !important;
+  --dsw-alias-interactive-bg-active: rgba(240,246,247,0.14) !important;
+  --dsw-alias-interactive-bg-hover-accent: rgba(224,148,58,0.24) !important;
+  --dsw-alias-interactive-bg-hover-solid: #1d3438 !important;
+  --dsw-alias-state-business-primary: #87c5d1 !important;
+  --dsw-alias-state-business-tertiary: #1d3438 !important;
+  --dsw-alias-state-success-primary: #6abf8a !important;
+  --dsw-alias-state-success-tertiary: #14272b !important;
+  --dsw-alias-state-warn-primary: #f0b05a !important;
+  --dsw-alias-state-warn-tertiary: #2a2015 !important;
+  --dsw-alias-state-error-primary: #d97652 !important;
+  --dsw-alias-markdown-inline-code: #1d3438 !important;
+  --dsw-alias-markdown-code-block: #14272b !important;
+  --dsw-alias-markdown-code-block-banner: #1d3438 !important;
+  --dsw-specific-sidebar-fill: #14272b !important;
+  --dsw-specific-sidebar-nav-item-active: #1d3438 !important;
+  --dsw-specific-sidebar-nav-item-hover: #14272b !important;
+  --dsw-specific-bubble: #1d3438 !important;
+  --dsw-specific-bubble-highlight: #2a4549 !important;
+}
+
+/* =====================================================================
+   DSH 回答界面美化 —— 立即生效覆盖块（无需重建）
+
+   用法：把本文件内容追加到当前运行实例的
+     node_modules/@deepseek-ai/dsh-web-frontend/dist/assets/index-CSGf6Qzd.css
+   末尾，然后硬刷新（Ctrl+F5）http://127.0.0.1:3080 。
+
+   注意：以下选择器使用「当前编译产物」的哈希类名（_markdown_1nba0_5 /
+   _tableScroll_1nba0_174）。这些哈希随构建变化；正式修复请使用
+   changes.md C 节的非哈希源码版本（.markdown / .tableScroll）。
+   ===================================================================== */
+
+/* 飞书风表格：外框 + 圆角 + 表头底色 + 斑马纹 + 整宽对齐 */
+._tableScroll_1nba0_174 {
+  border: 1px solid var(--dsw-alias-border-l2);
+  border-radius: 8px;
+}
+._tableScroll_1nba0_174 table {
+  width: 100%;
+  max-width: none;
+  border-collapse: collapse;
+}
+._tableScroll_1nba0_174 thead th {
+  background: var(--dsw-alias-interactive-bg-hover);
+  border-bottom: 2px solid var(--dsw-alias-border-l3);
+  white-space: nowrap;
+}
+._tableScroll_1nba0_174 tbody tr:nth-child(even) td {
+  background: color-mix(in srgb, var(--dsw-alias-interactive-bg-hover) 55%, transparent);
+}
+._tableScroll_1nba0_174 tbody tr:hover td {
+  background: var(--dsw-alias-interactive-bg-hover);
+}
+._tableScroll_1nba0_174 th,
+._tableScroll_1nba0_174 td {
+  vertical-align: top;
+}
+._tableScroll_1nba0_174 th:first-child,
+._tableScroll_1nba0_174 td:first-child {
+  padding-left: 16px;
+}
+._tableScroll_1nba0_174 th:last-child,
+._tableScroll_1nba0_174 td:last-child {
+  padding-right: 16px;
+}
+
+/* 标题分隔线：营造文档章节感 */
+._markdown_1nba0_5 h1 {
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--dsw-alias-border-l2);
+}
+._markdown_1nba0_5 h2 {
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--dsw-alias-border-l2);
+}
+
+/* 引用块：浅色底 + 圆角，区分度更高 */
+._markdown_1nba0_5 blockquote {
+  margin: 16px 0;
+  padding: 10px 14px 10px 16px;
+  border-left: 3px solid var(--dsw-alias-border-l3);
+  background: var(--dsw-alias-interactive-bg-hover);
+  border-radius: 0 8px 8px 0;
+}
+
+/* 引用块：浅色底 + 圆角，区分度更高 */
+._markdown_1nba0_5 blockquote {
+  margin: 16px 0;
+  padding: 10px 14px 10px 16px;
+  border-left: 3px solid var(--dsw-alias-border-l3);
+  background: var(--dsw-alias-interactive-bg-hover);
+  border-radius: 0 8px 8px 0;
+}
+
+/* =====================================================================
+   回复排版组件库 · PPT 精致风格（墨绿 / 琥珀 / 青瓷 / 铜红）
+   用法：在回复的 HTML 里写 class，例如
+     <div class="h-card"><b>标题</b>正文</div>
+     <div class="h-grid"><div class="h-card-amber">…</div><div class="h-card-celadon">…</div></div>
+   ===================================================================== */
+
+/* ---------- 基础卡片 ---------- */
+.h-card {
+  background: linear-gradient(180deg, #ffffff 0%, #f4f8f7 100%);
+  border: 1px solid #dce8ea;
+  border-radius: 16px;
+  padding: 22px 24px;
+  box-shadow: 0 1px 2px rgba(13,27,30,.04), 0 10px 28px -12px rgba(13,27,30,.12);
+  margin: 14px 0;
+  line-height: 1.75;
+  color: #1d3438;
+}
+.h-card b, .h-card strong { color: #0d1b1e; font-weight: 700; }
+
+/* 深色墨绿卡（主标题/结论卡） */
+.h-card-ink {
+  background: linear-gradient(135deg, #1d3438 0%, #0d1b1e 100%);
+  border: 1px solid #2a4549;
+  border-radius: 16px;
+  padding: 22px 24px;
+  color: #eef4f3;
+  box-shadow: 0 10px 28px -10px rgba(13,27,30,.35);
+  margin: 14px 0;
+  line-height: 1.75;
+}
+.h-card-ink b, .h-card-ink strong { color: #ffffff; font-weight: 700; }
+
+/* 琥珀金卡（AI/价值/亮点卡） */
+.h-card-amber {
+  background: linear-gradient(135deg, #fdf4e3 0%, #fae2b8 100%);
+  border: 1px solid #f0b05a;
+  border-radius: 16px;
+  padding: 22px 24px;
+  color: #3d2a12;
+  box-shadow: 0 8px 22px -12px rgba(224,148,58,.4);
+  margin: 14px 0;
+  line-height: 1.75;
+}
+.h-card-amber b, .h-card-amber strong { color: #7a4d12; font-weight: 700; }
+
+/* 青瓷蓝卡（人/协同/信息卡） */
+.h-card-celadon {
+  background: linear-gradient(135deg, #e8f4f6 0%, #cce7ec 100%);
+  border: 1px solid #87c5d1;
+  border-radius: 16px;
+  padding: 22px 24px;
+  color: #163a41;
+  box-shadow: 0 8px 22px -12px rgba(58,133,148,.35);
+  margin: 14px 0;
+  line-height: 1.75;
+}
+.h-card-celadon b, .h-card-celadon strong { color: #0f2b31; font-weight: 700; }
+
+/* 铜红卡（风险/警示卡） */
+.h-card-copper {
+  background: linear-gradient(135deg, #fbeae2 0%, #f4d6ca 100%);
+  border: 1px solid #eeb9a6;
+  border-radius: 16px;
+  padding: 22px 24px;
+  color: #4a2016;
+  box-shadow: 0 8px 22px -12px rgba(194,90,61,.35);
+  margin: 14px 0;
+  line-height: 1.75;
+}
+.h-card-copper b, .h-card-copper strong { color: #7c1f12; font-weight: 700; }
+
+/* ---------- 徽章 ---------- */
+.h-badge {
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .3px;
+  background: #f0f6f7;
+  color: #2a4549;
+  margin: 0 4px 6px 0;
+}
+.h-badge-ink    { background: #0d1b1e; color: #ffffff; }
+.h-badge-amber  { background: #fdf4e3; color: #c77d2a; }
+.h-badge-celadon{ background: #e8f4f6; color: #2d6b7a; }
+.h-badge-copper { background: #fbeae2; color: #a84632; }
+.h-badge-green  { background: #e3f1e9; color: #3d8b5f; }
+
+/* ---------- 提示框（4 语义色） ---------- */
+.h-callout {
+  border-left: 4px solid;
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin: 14px 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #1d3438;
+}
+.h-callout b { color: #0d1b1e; font-weight: 700; }
+.h-callout-info    { background: #dceaf0; border-left-color: #2d6b7a; }
+.h-callout-success { background: #e3f1e9; border-left-color: #3d8b5f; }
+.h-callout-warning { background: #faf0dc; border-left-color: #d89a2e; }
+.h-callout-danger  { background: #f5ddd8; border-left-color: #b63d2f; }
+
+/* ---------- 章节标题（渐变强调条） ---------- */
+.h-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: .2px;
+  color: #0d1b1e;
+  margin: 24px 0 12px;
+}
+.h-title::before {
+  content: '';
+  flex: none;
+  width: 5px;
+  height: 24px;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #e0943a 0%, #2d6b7a 100%);
+}
+.h-subtitle {
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #5a7a7f;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+/* ---------- 网格分栏 ---------- */
+.h-grid {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.h-grid > * { flex: 1 1 200px; margin: 0; }
+
+/* ---------- 统计数字 ---------- */
+.h-stat {
+  text-align: center;
+  padding: 20px 16px;
+  background: #ffffff;
+  border: 1px solid #dce8ea;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px -10px rgba(13,27,30,.12);
+  margin: 0;
+}
+.h-stat .n {
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  line-height: 1.1;
+  color: #0d1b1e;
+}
+.h-stat .l {
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #5a7a7f;
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+/* ---------- 渐变分隔线 ---------- */
+.h-divider {
+  height: 2px;
+  border: none;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #e0943a 0%, #2d6b7a 60%, transparent 100%);
+  margin: 20px 0;
+}
+
+/* ---------- 步骤条 ---------- */
+.h-step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #1d3438;
+}
+.h-step .num {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2d6b7a, #0d1b1e);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* =====================================================================
+   回复排版组件库 v2 · 设计感升级（克制 / 层级 / 留白 / 签名）
+   原则：1 主色墨绿 + 1 强调色琥珀，语义色仅用于成功/警告/风险。
+   ===================================================================== */
+
+/* 眉题（kicker）：小号、字距拉开、琥珀色 */
+.h-eyebrow {
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #c77d2a;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+/* 章节标题：粗体 + 签名式琥珀底线 */
+.h-title {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: .2px;
+  color: #0d1b1e;
+  margin: 26px 0 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid rgba(224,148,58,.35);
+}
+
+/* 中性卡片（默认）：白底 + 发丝线边框 + 轻阴影 + 大留白 */
+.h-card {
+  background: #ffffff;
+  border: 1px solid rgba(13,27,30,.08);
+  border-radius: 14px;
+  padding: 24px 26px;
+  box-shadow: 0 1px 2px rgba(13,27,30,.03), 0 8px 24px -16px rgba(13,27,30,.12);
+  margin: 14px 0;
+  line-height: 1.75;
+  color: #1d3438;
+}
+.h-card b, .h-card strong { color: #0d1b1e; font-weight: 700; }
+
+/* 墨绿主卡（唯一深色，用于 hero/结论） */
+.h-card-ink {
+  background: linear-gradient(135deg, #1d3438 0%, #0d1b1e 100%);
+  border: 1px solid #2a4549;
+  border-radius: 14px;
+  padding: 26px 28px;
+  color: #eef4f3;
+  box-shadow: 0 12px 32px -16px rgba(13,27,30,.4);
+  margin: 14px 0;
+  line-height: 1.75;
+}
+.h-card-ink b, .h-card-ink strong { color: #ffffff; font-weight: 700; }
+
+/* 琥珀强调卡（唯一强调色，用于一个亮点） */
+.h-card-amber {
+  background: linear-gradient(135deg, #fdf4e3 0%, #fae2b8 100%);
+  border: 1px solid #f0b05a;
+  border-radius: 14px;
+  padding: 24px 26px;
+  color: #3d2a12;
+  margin: 14px 0;
+  line-height: 1.75;
+}
+.h-card-amber b, .h-card-amber strong { color: #7a4d12; font-weight: 700; }
+
+/* 青瓷卡（信息/人，语义级使用） */
+.h-card-celadon {
+  background: #eef7f8;
+  border: 1px solid #cce7ec;
+  border-radius: 14px;
+  padding: 24px 26px;
+  color: #163a41;
+  margin: 14px 0;
+  line-height: 1.75;
+}
+.h-card-celadon b, .h-card-celadon strong { color: #0f2b31; font-weight: 700; }
+
+/* 铜红卡（风险，语义级使用） */
+.h-card-copper {
+  background: #fbeee8;
+  border: 1px solid #f4d6ca;
+  border-radius: 14px;
+  padding: 24px 26px;
+  color: #4a2016;
+  margin: 14px 0;
+  line-height: 1.75;
+}
+.h-card-copper b, .h-card-copper strong { color: #7c1f12; font-weight: 700; }
+
+/* 徽章（克制：中性 + 墨绿 + 琥珀 + 语义） */
+.h-badge {
+  display: inline-block;
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .4px;
+  background: #f0f6f7;
+  color: #2a4549;
+  margin: 0 4px 6px 0;
+}
+.h-badge-ink    { background: #0d1b1e; color: #ffffff; }
+.h-badge-amber  { background: #fdf4e3; color: #c77d2a; }
+.h-badge-celadon{ background: #e8f4f6; color: #2d6b7a; }
+.h-badge-copper { background: #fbeae2; color: #a84632; }
+.h-badge-green  { background: #e3f1e9; color: #3d8b5f; }
+
+/* 提示框（语义色，克制使用） */
+.h-callout {
+  border-left: 4px solid;
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin: 14px 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #1d3438;
+}
+.h-callout b { color: #0d1b1e; font-weight: 700; }
+.h-callout-info    { background: #dceaf0; border-left-color: #2d6b7a; }
+.h-callout-success { background: #e3f1e9; border-left-color: #3d8b5f; }
+.h-callout-warning { background: #faf0dc; border-left-color: #d89a2e; }
+.h-callout-danger  { background: #f5ddd8; border-left-color: #b63d2f; }
+
+/* 网格分栏 */
+.h-grid { display: flex; gap: 14px; flex-wrap: wrap; margin: 12px 0; }
+.h-grid > * { flex: 1 1 200px; margin: 0; }
+
+/* 统计数字 */
+.h-stat {
+  text-align: center;
+  padding: 22px 16px;
+  background: #ffffff;
+  border: 1px solid rgba(13,27,30,.08);
+  border-radius: 14px;
+  box-shadow: 0 6px 18px -14px rgba(13,27,30,.15);
+  margin: 0;
+}
+.h-stat .n { font-size: 38px; font-weight: 800; letter-spacing: -1px; line-height: 1.1; color: #0d1b1e; }
+.h-stat .l { font-size: 12px; letter-spacing: 1.5px; color: #5a7a7f; margin-top: 6px; font-weight: 700; text-transform: uppercase; }
+
+/* 签名式渐变分隔线 */
+.h-divider {
+  height: 2px;
+  border: none;
+  border-radius: 2px;
+  background: linear-gradient(90deg, rgba(224,148,58,.5) 0%, rgba(45,107,122,.4) 50%, transparent 100%);
+  margin: 22px 0;
+}
+
+/* 步骤条 */
+.h-step { display: flex; align-items: center; gap: 10px; padding: 8px 0; font-size: 14px; color: #1d3438; }
+.h-step .num {
+  flex: none;
+  width: 26px; height: 26px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2d6b7a, #0d1b1e);
+  color: #fff;
+  font-size: 13px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* =====================================================================
+   回复排版组件库 v3 · 克制版（精致 PPT 风）
+   原则：90% 中性 + 1 强调色琥珀；发丝边框 + 轻阴影；不用重渐变。
+   ===================================================================== */
+
+/* 眉题：小号、字距拉开、琥珀（签名色） */
+.h-eyebrow {
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #c77d2a;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+/* 标题：大、重、字距微收 */
+.h-title {
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -.3px;
+  line-height: 1.3;
+  color: #0d1b1e;
+  margin: 24px 0 14px;
+}
+
+/* 副题/导语：次级色、宽松行高 */
+.h-subtitle {
+  font-size: 14px;
+  color: #5a7a7f;
+  line-height: 1.8;
+  margin-bottom: 18px;
+  max-width: 640px;
+}
+
+/* 中性卡片（默认）：白底 + 发丝边框 + 轻阴影，无渐变 */
+.h-card {
+  background: #ffffff;
+  border: 1px solid rgba(13, 27, 30, .07);
+  border-radius: 10px;
+  padding: 22px 24px;
+  box-shadow: 0 1px 3px rgba(13, 27, 30, .04);
+  margin: 12px 0;
+  line-height: 1.75;
+  color: #1d3438;
+}
+.h-card b, .h-card strong { color: #0d1b1e; font-weight: 700; }
+
+/* 墨绿主卡（hero/结论专用，每篇最多 1 个）：平铺深色，不用渐变 */
+.h-card-ink {
+  background: #0d1b1e;
+  border: 1px solid #1d3438;
+  border-radius: 10px;
+  padding: 22px 24px;
+  color: #eef4f3;
+  box-shadow: none;
+  margin: 12px 0;
+  line-height: 1.75;
+}
+.h-card-ink b, .h-card-ink strong { color: #ffffff; font-weight: 700; }
+
+/* 琥珀强调卡（亮点专用，每篇最多 1 个）：浅琥珀平铺 */
+.h-card-amber {
+  background: #fdf4e3;
+  border: 1px solid #f0b05a;
+  border-radius: 10px;
+  padding: 22px 24px;
+  color: #3d2a12;
+  margin: 12px 0;
+  line-height: 1.75;
+}
+.h-card-amber b, .h-card-amber strong { color: #7a4d12; font-weight: 700; }
+
+/* 徽章：中性 + 语义，克制 */
+.h-badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .3px;
+  background: #f0f6f7;
+  color: #3d5a5f;
+  margin: 0 4px 6px 0;
+}
+.h-badge-ink     { background: #0d1b1e; color: #ffffff; }
+.h-badge-amber   { background: #fdf4e3; color: #c77d2a; }
+.h-badge-celadon { background: #e8f4f6; color: #2d6b7a; }
+.h-badge-copper  { background: #fbeae2; color: #a84632; }
+.h-badge-green   { background: #e3f1e9; color: #3d8b5f; }
+
+/* 提示框：中性底 + 彩色左边框（语义） */
+.h-callout {
+  border-left: 3px solid;
+  border-radius: 8px;
+  padding: 13px 16px;
+  margin: 12px 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #1d3438;
+  background: #f7f9f8;
+}
+.h-callout b { color: #0d1b1e; font-weight: 700; }
+.h-callout-info    { border-left-color: #2d6b7a; }
+.h-callout-success { border-left-color: #3d8b5f; }
+.h-callout-warning { border-left-color: #e0943a; }
+.h-callout-danger  { border-left-color: #b63d2f; }
+
+/* 网格分栏 */
+.h-grid { display: flex; gap: 14px; flex-wrap: wrap; margin: 12px 0; }
+.h-grid > * { flex: 1 1 180px; margin: 0; }
+
+/* 统计数字：大数字 + 上标小标签；琥珀只点一个 */
+.h-stat {
+  text-align: left;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid rgba(13, 27, 30, .07);
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(13, 27, 30, .04);
+  margin: 0;
+}
+.h-stat .n {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  line-height: 1.1;
+  color: #0d1b1e;
+}
+.h-stat .n.h-accent { color: #c77d2a; }
+.h-stat .l {
+  font-size: 12px;
+  letter-spacing: 1.2px;
+  color: #5a7a7f;
+  margin-top: 6px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* 发丝分隔线（无渐变） */
+.h-divider {
+  height: 1px;
+  border: none;
+  background: rgba(13, 27, 30, .08);
+  margin: 22px 0;
+}
+
+/* 步骤条 */
+.h-step { display: flex; align-items: center; gap: 10px; padding: 7px 0; font-size: 14px; color: #1d3438; }
+.h-step .num {
+  flex: none;
+  width: 24px; height: 24px;
+  border-radius: 50%;
+  background: #0d1b1e;
+  color: #ffffff;
+  font-size: 12px; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* 强调词（琥珀，唯一允许大面积着色的地方） */
+.h-accent { color: #c77d2a; font-weight: 700; }
+
+/* =====================================================================
+   回复排版组件库 v4 · 精致细节（悬停 / 章节编号 / 签名）
+   ===================================================================== */
+
+/* 卡片 & 统计：悬停微浮起 + 阴影加深（"活"的细节） */
+.h-card,
+.h-card-ink,
+.h-card-amber,
+.h-stat {
+  transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+}
+.h-card:hover,
+.h-card-ink:hover,
+.h-card-amber:hover,
+.h-stat:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px -16px rgba(13, 27, 30, .20);
+}
+
+/* 章节编号（眉题右侧的 01/02 琥珀序号） */
+.h-num {
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #8aa6ab;
+  font-weight: 700;
+}
+.h-num b {
+  color: #c77d2a;
+  font-weight: 800;
+}
+
+/* 章节标题 + 编号组合：标题左侧带琥珀竖条签名 */
+.h-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.h-title::before {
+  content: '';
+  flex: none;
+  width: 4px;
+  height: 20px;
+  border-radius: 2px;
+  background: #c77d2a;
+}
+
+/* 引用金句（大号、衬线感、左琥珀边） */
+.h-quote {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: .2px;
+  line-height: 1.7;
+  color: #0d1b1e;
+  border-left: 3px solid #c77d2a;
+  padding: 4px 0 4px 16px;
+  margin: 16px 0;
+}
+.h-quote .h-accent { color: #c77d2a; }
+
+/* =====================================================================
+   回复排版组件库 v5 · 色彩丰富化（有色彩、不花）
+   卡片底色带色相（非纯白），语义色卡用轻渐变；克制仍保留。
+   ===================================================================== */
+
+/* 中性卡：纸色微绿调，非纯白 */
+.h-card {
+  background: #f4f8f6;
+  border: 1px solid rgba(13, 27, 30, .08);
+  border-radius: 12px;
+  padding: 22px 24px;
+  box-shadow: 0 1px 3px rgba(13, 27, 30, .05);
+  margin: 12px 0;
+  line-height: 1.75;
+  color: #1d3438;
+}
+.h-card b, .h-card strong { color: #0d1b1e; font-weight: 700; }
+
+/* 墨绿主卡：深色轻渐变（hero/结论） */
+.h-card-ink {
+  background: linear-gradient(135deg, #24474d 0%, #0d1b1e 100%);
+  border: 1px solid #2a4549;
+  border-radius: 12px;
+  padding: 24px 26px;
+  color: #eef4f3;
+  box-shadow: 0 12px 32px -18px rgba(13, 27, 30, .45);
+  margin: 12px 0;
+  line-height: 1.75;
+}
+.h-card-ink b, .h-card-ink strong { color: #ffffff; font-weight: 700; }
+
+/* 琥珀强调卡：轻渐变 */
+.h-card-amber {
+  background: linear-gradient(135deg, #fdf6e6 0%, #f6e3bb 100%);
+  border: 1px solid #f0b05a;
+  border-radius: 12px;
+  padding: 22px 24px;
+  color: #3d2a12;
+  margin: 12px 0;
+  line-height: 1.75;
+}
+.h-card-amber b, .h-card-amber strong { color: #7a4d12; font-weight: 700; }
+
+/* 青瓷卡：轻渐变 */
+.h-card-celadon {
+  background: linear-gradient(135deg, #eef7f8 0%, #d8edf1 100%);
+  border: 1px solid #87c5d1;
+  border-radius: 12px;
+  padding: 22px 24px;
+  color: #163a41;
+  margin: 12px 0;
+  line-height: 1.75;
+}
+.h-card-celadon b, .h-card-celadon strong { color: #0f2b31; font-weight: 700; }
+
+/* 铜红卡：轻渐变 */
+.h-card-copper {
+  background: linear-gradient(135deg, #fbeee7 0%, #f4d7c8 100%);
+  border: 1px solid #eeb9a6;
+  border-radius: 12px;
+  padding: 22px 24px;
+  color: #4a2016;
+  margin: 12px 0;
+  line-height: 1.75;
+}
+.h-card-copper b, .h-card-copper strong { color: #7c1f12; font-weight: 700; }
+
+/* =====================================================================
+   智能纪要可视化报告 v6 · 会议档案信息图风
+   特征：深色封面 + REC 元信息 + 大号数字章节 + 时间线 + 金句「」 + 待办 T 编号
+   ===================================================================== */
+
+/* ---------- 封面 ---------- */
+.r-cover {
+  background: linear-gradient(150deg, #163136 0%, #0d1b1e 70%);
+  border-radius: 18px;
+  padding: 34px 30px 30px;
+  color: #eef4f3;
+  margin: 16px 0 28px;
+}
+.r-rec {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  color: #ff6b62;
+  font-weight: 800;
+}
+.r-rec::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ff5f56;
+  box-shadow: 0 0 0 3px rgba(255, 95, 86, .25);
+}
+.r-cover h1 {
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -.3px;
+  line-height: 1.35;
+  color: #ffffff;
+  margin: 14px 0 10px;
+}
+.r-cover .meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  font-size: 12px;
+  letter-spacing: .4px;
+  color: #8aa6ab;
+}
+.r-cover .meta b { color: #f7c980; font-weight: 700; }
+.r-cover .sum {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #b8cdd1;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(240, 246, 247, .12);
+}
+
+/* ---------- 章节头：大号数字 + 中英文 ---------- */
+.r-sec {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  margin: 38px 0 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(13, 27, 30, .09);
+}
+.r-sec .num {
+  flex: none;
+  font-size: 42px;
+  font-weight: 900;
+  letter-spacing: -2px;
+  line-height: 1;
+  color: #c77d2a;
+}
+.r-sec .tt { display: flex; flex-direction: column; gap: 2px; }
+.r-sec .zh { font-size: 20px; font-weight: 800; letter-spacing: -.2px; color: #0d1b1e; }
+.r-sec .en { font-size: 11px; letter-spacing: 3.5px; color: #8aa6ab; font-weight: 700; text-transform: uppercase; }
+
+/* ---------- 流程（STEP1 → STEP2 → STEP3） ---------- */
+.r-flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  padding: 6px 0 10px;
+}
+.r-flow .s {
+  background: #f4f8f6;
+  border: 1px solid rgba(13, 27, 30, .09);
+  border-radius: 8px;
+  padding: 6px 12px;
+  color: #1d3438;
+  font-weight: 600;
+}
+.r-flow .s b { color: #c77d2a; font-weight: 800; margin-right: 4px; }
+.r-flow .a { color: #c77d2a; font-weight: 800; flex: none; }
+
+/* ---------- 时间线 ---------- */
+.r-tl { margin: 4px 0 8px; }
+.r-tl-item {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding: 11px 0;
+  border-bottom: 1px solid rgba(13, 27, 30, .06);
+}
+.r-tl-item:last-child { border-bottom: none; }
+.r-tl-time {
+  flex: none;
+  font-family: "JetBrains Mono", Consolas, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  color: #c77d2a;
+  min-width: 46px;
+}
+.r-tl-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.r-tl-title { font-size: 14px; font-weight: 700; color: #0d1b1e; }
+.r-tl-sum { font-size: 13px; color: #5a7a7f; line-height: 1.6; }
+
+/* ---------- 待办（T1 / T2 …） ---------- */
+.r-todo {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 11px 0;
+  border-bottom: 1px solid rgba(13, 27, 30, .06);
+}
+.r-todo:last-child { border-bottom: none; }
+.r-todo .t {
+  flex: none;
+  font-family: "JetBrains Mono", Consolas, monospace;
+  font-size: 12px;
+  font-weight: 800;
+  color: #c77d2a;
+  min-width: 26px;
+}
+.r-todo .task { flex: 1; min-width: 0; font-size: 14px; color: #1d3438; line-height: 1.6; }
+.r-todo .m { flex: none; font-size: 12px; color: #8aa6ab; text-align: right; line-height: 1.6; }
+
+/* ---------- 金句（「」open/close-quote） ---------- */
+.r-quote {
+  quotes: '「' '」';
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: .2px;
+  line-height: 1.7;
+  color: #0d1b1e;
+  border-left: 3px solid #c77d2a;
+  padding: 10px 0 6px 16px;
+  margin: 14px 0 4px;
+}
+.r-quote::before { content: open-quote; color: #c77d2a; }
+.r-quote::after { content: close-quote; color: #c77d2a; }
+.r-quote-interp {
+  font-size: 13px;
+  color: #5a7a7f;
+  line-height: 1.7;
+  margin: 0 0 14px 19px;
+}
+
+/* ---------- 决策卡（问题 → 方案 → 依据） ---------- */
+.r-decision {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(13, 27, 30, .06);
+  font-size: 14px;
+  line-height: 1.7;
+}
+.r-decision:last-child { border-bottom: none; }
+.r-decision .q { color: #0d1b1e; font-weight: 700; }
+.r-decision .q::before { content: '问题 · '; color: #c77d2a; font-weight: 800; }
+.r-decision .o { color: #1d3438; }
+.r-decision .o::before { content: '方案 · '; color: #2d6b7a; font-weight: 800; }
+.r-decision .w { color: #5a7a7f; }
+.r-decision .w::before { content: '依据 · '; color: #3d8b5f; font-weight: 800; }
+
+/* ---------- 页脚 ---------- */
+.r-footer {
+  margin-top: 36px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(13, 27, 30, .1);
+  font-size: 12px;
+  line-height: 1.9;
+  color: #8aa6ab;
+}
+.r-footer a { color: #2d6b7a; text-decoration: none; }
+.r-footer .disc { margin-top: 6px; }
+
+/* =====================================================================
+   组件库 v7 · 深色模式适配 + 对齐微调
+   消除「浅色组件浮在深色聊天框上」的割裂感。
+   ===================================================================== */
+
+/* ---------- 对齐微调（通用） ---------- */
+.r-sec { align-items: center; }
+.r-tl-item { align-items: center; }
+.r-todo { align-items: center; }
+.h-grid > * { display: flex; flex-direction: column; justify-content: flex-start; }
+
+/* =====================================================================
+   深色模式：全部组件切换为墨绿深色系
+   ===================================================================== */
+body[data-ds-dark-theme] .h-eyebrow { color: #f0b05a; }
+body[data-ds-dark-theme] .h-title { color: #f0f6f7; }
+body[data-ds-dark-theme] .h-title::before { background: #f0b05a; }
+body[data-ds-dark-theme] .h-subtitle { color: #8aa6ab; }
+body[data-ds-dark-theme] .h-num { color: #8aa6ab; }
+body[data-ds-dark-theme] .h-num b { color: #f0b05a; }
+body[data-ds-dark-theme] .h-quote { color: #f0f6f7; border-left-color: #f0b05a; }
+body[data-ds-dark-theme] .h-accent { color: #f7c980; }
+
+/* 卡片 */
+body[data-ds-dark-theme] .h-card {
+  background: #14272b;
+  border-color: rgba(240, 246, 247, .10);
+  color: #b8cdd1;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .30);
+}
+body[data-ds-dark-theme] .h-card b,
+body[data-ds-dark-theme] .h-card strong { color: #f0f6f7; }
+body[data-ds-dark-theme] .h-card-ink {
+  background: linear-gradient(150deg, #14272b 0%, #0d1b1e 100%);
+  border-color: #1d3438;
+  color: #eef4f3;
+  box-shadow: 0 12px 32px -18px rgba(0, 0, 0, .6);
+}
+body[data-ds-dark-theme] .h-card-ink b { color: #ffffff; }
+body[data-ds-dark-theme] .h-card-amber {
+  background: #2a2015;
+  border-color: #6b4f1f;
+  color: #f7c980;
+}
+body[data-ds-dark-theme] .h-card-amber b { color: #f7c980; }
+body[data-ds-dark-theme] .h-card-celadon {
+  background: #14272b;
+  border-color: #2d6b7a;
+  color: #87c5d1;
+}
+body[data-ds-dark-theme] .h-card-celadon b { color: #87c5d1; }
+body[data-ds-dark-theme] .h-card-copper {
+  background: #2a1210;
+  border-color: #5c2d20;
+  color: #eeb9a6;
+}
+body[data-ds-dark-theme] .h-card-copper b { color: #f0b09a; }
+
+/* 徽章 */
+body[data-ds-dark-theme] .h-badge { background: #1d3438; color: #b8cdd1; }
+body[data-ds-dark-theme] .h-badge-ink { background: #f0f6f7; color: #0d1b1e; }
+body[data-ds-dark-theme] .h-badge-amber { background: #2a2015; color: #f7c980; }
+body[data-ds-dark-theme] .h-badge-celadon { background: #14272b; color: #87c5d1; }
+body[data-ds-dark-theme] .h-badge-copper { background: #2a1210; color: #eeb9a6; }
+body[data-ds-dark-theme] .h-badge-green { background: #14272b; color: #6abf8a; }
+
+/* 提示框 */
+body[data-ds-dark-theme] .h-callout { background: #14272b; color: #b8cdd1; }
+body[data-ds-dark-theme] .h-callout b { color: #f0f6f7; }
+body[data-ds-dark-theme] .h-callout-info { border-left-color: #5aa5b3; }
+body[data-ds-dark-theme] .h-callout-success { border-left-color: #6abf8a; }
+body[data-ds-dark-theme] .h-callout-warning { border-left-color: #f0b05a; }
+body[data-ds-dark-theme] .h-callout-danger { border-left-color: #d97652; }
+
+/* 统计 */
+body[data-ds-dark-theme] .h-stat {
+  background: #14272b;
+  border-color: rgba(240, 246, 247, .10);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .30);
+}
+body[data-ds-dark-theme] .h-stat .n { color: #f0f6f7; }
+body[data-ds-dark-theme] .h-stat .n.h-accent { color: #f7c980; }
+body[data-ds-dark-theme] .h-stat .l { color: #8aa6ab; }
+
+/* 步骤 / 分隔线 */
+body[data-ds-dark-theme] .h-step { color: #b8cdd1; }
+body[data-ds-dark-theme] .h-step .num { background: #2d6b7a; }
+body[data-ds-dark-theme] .h-divider { background: rgba(240, 246, 247, .10); }
+
+/* 纪要封面（保持深色，微调） */
+body[data-ds-dark-theme] .r-cover {
+  background: linear-gradient(150deg, #1a333a 0%, #0d1b1e 70%);
+  border: 1px solid rgba(240, 246, 247, .08);
+}
+
+/* 章节头 */
+body[data-ds-dark-theme] .r-sec { border-bottom-color: rgba(240, 246, 247, .10); }
+body[data-ds-dark-theme] .r-sec .num { color: #f0b05a; }
+body[data-ds-dark-theme] .r-sec .zh { color: #f0f6f7; }
+body[data-ds-dark-theme] .r-sec .en { color: #8aa6ab; }
+
+/* 流程 */
+body[data-ds-dark-theme] .r-flow .s {
+  background: #1d3438;
+  border-color: rgba(240, 246, 247, .10);
+  color: #b8cdd1;
+}
+body[data-ds-dark-theme] .r-flow .s b { color: #f0b05a; }
+body[data-ds-dark-theme] .r-flow .a { color: #f0b05a; }
+
+/* 时间线 */
+body[data-ds-dark-theme] .r-tl-item { border-bottom-color: rgba(240, 246, 247, .08); }
+body[data-ds-dark-theme] .r-tl-time { color: #f0b05a; }
+body[data-ds-dark-theme] .r-tl-title { color: #f0f6f7; }
+body[data-ds-dark-theme] .r-tl-sum { color: #8aa6ab; }
+
+/* 待办 */
+body[data-ds-dark-theme] .r-todo { border-bottom-color: rgba(240, 246, 247, .08); }
+body[data-ds-dark-theme] .r-todo .t { color: #f0b05a; }
+body[data-ds-dark-theme] .r-todo .task { color: #b8cdd1; }
+body[data-ds-dark-theme] .r-todo .m { color: #8aa6ab; }
+
+/* 金句 */
+body[data-ds-dark-theme] .r-quote { color: #f0f6f7; border-left-color: #f0b05a; }
+body[data-ds-dark-theme] .r-quote::before,
+body[data-ds-dark-theme] .r-quote::after { color: #f0b05a; }
+body[data-ds-dark-theme] .r-quote-interp { color: #8aa6ab; }
+
+/* 决策卡 */
+body[data-ds-dark-theme] .r-decision { border-bottom-color: rgba(240, 246, 247, .08); }
+body[data-ds-dark-theme] .r-decision .q { color: #f0f6f7; }
+body[data-ds-dark-theme] .r-decision .o { color: #b8cdd1; }
+body[data-ds-dark-theme] .r-decision .w { color: #8aa6ab; }
+
+/* 页脚 */
+body[data-ds-dark-theme] .r-footer { border-top-color: rgba(240, 246, 247, .10); color: #8aa6ab; }
+body[data-ds-dark-theme] .r-footer a { color: #87c5d1; }
+
+/* fix: dark mode user-message bubble must be dark (so light text is visible) */
+body[data-ds-dark-theme] {
+  --dsw-specific-bubble: #1d3438 !important;
+  --dsw-specific-bubble-highlight: #2a4549 !important;
+}
+
+/* bubble: remove distinct bubble background — blend into page background */
+body {
+  --dsw-specific-bubble: transparent !important;
+  --dsw-specific-bubble-highlight: transparent !important;
+}
+
+/* fix: section header number + title/subtitle top-aligned */
+.r-sec {
+  align-items: flex-start;
+}
+.r-sec .num {
+  line-height: 1.05;
+}
+
+/* fix: english label bottom-aligns with the big number */
+.r-sec {
+  align-items: flex-end;
+}
+
+/* section header: zh title top-align + en label bottom-align with the big number */
+.r-sec {
+  align-items: stretch;
+  gap: 16px;
+}
+.r-sec .num {
+  height: 40px;
+  font-size: 40px;
+  line-height: 1;
+}
+.r-sec .tt {
+  height: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0;
+}
+.r-sec .zh {
+  font-size: 21px;
+  line-height: 1;
+}
+.r-sec .en {
+  font-size: 11px;
+  line-height: 1;
+}
+
+/* number: tighten line-height so the digit glyph visually top-aligns with the title */
+.r-sec .num {
+  height: 40px;
+  font-size: 40px;
+  line-height: 0.75;
+}
+
